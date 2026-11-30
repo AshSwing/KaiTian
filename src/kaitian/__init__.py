@@ -1,2 +1,3 @@
-def main() -> None:
-    print("Hello from kaitian!")
+from . import logger
+
+__all__ = ["logger"]
